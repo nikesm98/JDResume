@@ -1,0 +1,99 @@
+{
+  "name": "Nikhil Mahara",
+  "title": "Software Engineer | Full Stack Developer | Backend Developer",
+  "contact": {
+    "phone": "+91 96546 32744",
+    "email": "nikesm9818@gmail.com",
+    "linkedin": "linkedin.com/in/nikhil-singh-sm",
+    "github": "github.com/nikesm98",
+    "location": "New Delhi, India"
+  },
+
+  "summary": "Software Engineer with 1+ year of experience building and maintaining production-grade backend and full-stack systems. Skilled in RESTful APIs with Kotlin and Node.js, Angular UIs, and optimizing data access with MongoDB and Elasticsearch across microservices architectures. Experienced with Docker, Kubernetes, and GCP pipelines, debugging production defects, and delivering features in fast-paced Agile teams.",
+
+  "experience": [
+    {
+      "role": "Jr. Software Engineer",
+      "type": "| Full-time",
+      "company": "CJ Darcl Logistics Ltd.",
+      "location": "Gurugram, Haryana",
+      "start": "Apr 2025",
+      "end": "Present",
+      "bullets": [
+        "Engineered scalable backend services using Kotlin and Jersey within a microservices architecture, reducing backend processing errors by ~20%.",
+        "Optimized MongoDB and Elasticsearch data access patterns, achieving ~30% faster query retrieval times.",
+        "Enhanced 10+ Angular components to streamline state transitions, reducing UI crashes by ~30% and improving workflow completion rates.",
+        "Resolved 15+ production API inconsistencies with request validation (~35% fewer errors) and contributed to Docker-based CI/CD across GCP Artifact Registry and Kubernetes, cutting manual deployment steps by ~25%."
+      ],
+      "tech": "Kotlin, Jersey, MongoDB, Elasticsearch, Angular"
+    },
+    {
+      "role": "SDE Intern",
+      "type": "| Internship",
+      "company": "Vedalytics Solutions CP",
+      "location": "New Delhi",
+      "start": "Nov 2024",
+      "end": "Apr 2025",
+      "bullets": [
+        "Built Python (NumPy, Pandas) data pipelines, reducing manual preparation by ~40% and per-cycle processing time by ~65%.",
+        "Created 4 dashboards and 10+ reports, improving stakeholder decision-making by ~30% and reducing ad-hoc requests.",
+        "Developed 2 Node.js (Express.js) API modules and 3 React features, cutting response time by ~25% and improving frontend load performance by ~20%."
+      ],
+      "tech": "Python, NumPy, Pandas, Node.js, Express.js, React"
+    }
+  ],
+
+  "skills": {
+    "Programming Languages": "Kotlin, TypeScript, JavaScript, Python",
+    "Frameworks & Libraries": "NestJS, Jersey, Node.js, Express.js, Angular, React",
+    "Databases": "MongoDB, SQL, Elasticsearch, Redis",
+    "Tools & Platforms": "Git, GitHub, Docker, Kubernetes, Kafka, BullMQ, GCP, Azure DevOps, GitHub Actions, REST APIs, WebSockets, Microservices",
+    "Strengths": "Problem Solving, Critical Thinking, Debugging, Cross-functional Collaboration"
+  },
+
+  "projects": [
+    {
+      "name": "DevFlow",
+      "subtitle": "Modular-Monolith Engineering Management SaaS",
+      "date": "May 2026 - Jul 2026",
+      "bullets": [
+        "Architected a modular-monolith SaaS (NestJS, MongoDB) exposing REST and WebSocket APIs that unify repositories, tickets, sprints, and real-time notifications for engineering teams.",
+        "Implemented JWT authentication with refresh-token rotation and role-based access control (RBAC) on all mutating routes, and delivered real-time notifications via a domain-event bus migrated to Kafka producers/consumers.",
+        "Built Redis cache-aside analytics dashboards (velocity, completion %, workload) with event-based invalidation and BullMQ background jobs for GitHub repo sync; hardened with Prometheus/Grafana, Docker, Kubernetes, and GitHub Actions CI."
+      ],
+      "tech": "NestJS, MongoDB, Kafka, Redis, BullMQ, WebSockets, Docker, Kubernetes"
+    },
+    {
+      "name": "Swastha Yogi",
+      "subtitle": "Full Stack Healthcare Platform",
+      "date": "Dec 2025 - Jan 2026",
+      "bullets": [
+        "Architected a healthcare platform for patient management, appointment scheduling, and secure medical-record workflows across multiple user roles.",
+        "Developed RESTful APIs with Node.js and Express.js and optimized SQL schema and queries, boosting data retrieval performance by ~40% and cutting response times by ~30%.",
+        "Containerized services with Docker and Kubernetes (~60% less deployment effort) and added centralized logging with Elasticsearch and Kibana, reducing troubleshooting time by ~50%."
+      ],
+      "tech": "Angular, Node.js, Express, SQL, Docker, Kubernetes, Elasticsearch"
+    }
+  ],
+
+  "education": [
+    {
+      "school": "VIT Bhopal University",
+      "location": "Bhopal, Madhya Pradesh",
+      "degree": "B.Tech in Computer Science (Specialization in AI and Machine Learning)",
+      "date": "Aug 2021 - Jul 2025",
+      "score": "CGPA : 8.19"
+    },
+    {
+      "school": "Delhi Police Public School",
+      "location": "Safdarjung Enclave, Delhi",
+      "degree": "12th Standard (CBSE)",
+      "date": "May 2020 - May 2021",
+      "score": "Percentage : 87%"
+    }
+  ],
+
+  "certifications": [
+    "AWS Certified Cloud Practitioner (2024)"
+  ]
+}

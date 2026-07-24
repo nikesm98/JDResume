@@ -1,0 +1,84 @@
+[2026-07-24T07:01:24.851Z] [INFO] ========================================================================================================================
+[2026-07-24T07:01:24.851Z] [INFO] Initializing MAM Client.
+App: com.microsoft.edge 150.0.4078.83
+SDK: 2.1.367.0
+OS: windows 10.0.26200.8875
+DeviceType: Desktop
+Manufacturer: Dell Inc.
+Model: Dell Pro 14 PC14250
+Telemetry: yes
+Managed device support: enabled
+[2026-07-24T07:01:24.852Z] [INFO] Telemetry session a723de2d-13af-49db-be2c-788534b85eff.
+[2026-07-24T07:01:24.852Z] [INFO] Initializing cache (v1).
+[2026-07-24T07:04:34.904Z] [INFO] ========================================================================================================================
+[2026-07-24T07:04:34.904Z] [INFO] Initializing MAM Client.
+App: com.microsoft.edge 150.0.4078.83
+SDK: 2.1.367.0
+OS: windows 10.0.26200.8875
+DeviceType: Desktop
+Manufacturer: Dell Inc.
+Model: Dell Pro 14 PC14250
+Telemetry: yes
+Managed device support: enabled
+[2026-07-24T07:04:34.904Z] [INFO] Telemetry session f0682802-72d5-4b84-8768-0bdba3d45dad.
+[2026-07-24T07:04:34.947Z] [INFO] Reinitialized cache (v1).
+[2026-07-24T07:06:28.622Z] [INFO] ========================================================================================================================
+[2026-07-24T07:06:28.622Z] [INFO] Initializing MAM Client.
+App: com.microsoft.edge 150.0.4078.83
+SDK: 2.1.367.0
+OS: windows 10.0.26200.8875
+DeviceType: Desktop
+Manufacturer: Dell Inc.
+Model: Dell Pro 14 PC14250
+Telemetry: yes
+Managed device support: enabled
+[2026-07-24T07:06:28.622Z] [INFO] Telemetry session 3b3d44af-50ed-4484-8918-74e9440858dc.
+[2026-07-24T07:06:28.631Z] [INFO] Reinitialized cache (v1).
+[2026-07-24T07:09:14.720Z] [INFO] ========================================================================================================================
+[2026-07-24T07:09:14.720Z] [INFO] Initializing MAM Client.
+App: com.microsoft.edge 150.0.4078.83
+SDK: 2.1.367.0
+OS: windows 10.0.26200.8875
+DeviceType: Desktop
+Manufacturer: Dell Inc.
+Model: Dell Pro 14 PC14250
+Telemetry: yes
+Managed device support: enabled
+[2026-07-24T07:09:14.721Z] [INFO] Telemetry session d585bd0e-3551-4365-83c0-811100f2a037.
+[2026-07-24T07:09:14.723Z] [INFO] Reinitialized cache (v1).
+[2026-07-24T07:10:37.025Z] [INFO] ========================================================================================================================
+[2026-07-24T07:10:37.025Z] [INFO] Initializing MAM Client.
+App: com.microsoft.edge 150.0.4078.83
+SDK: 2.1.367.0
+OS: windows 10.0.26200.8875
+DeviceType: Desktop
+Manufacturer: Dell Inc.
+Model: Dell Pro 14 PC14250
+Telemetry: yes
+Managed device support: enabled
+[2026-07-24T07:10:37.026Z] [INFO] Telemetry session e9a5a0d0-d9f9-4ace-a00f-c855602c4ece.
+[2026-07-24T07:10:37.034Z] [INFO] Reinitialized cache (v1).
+[2026-07-24T07:11:38.594Z] [INFO] ========================================================================================================================
+[2026-07-24T07:11:38.595Z] [INFO] Initializing MAM Client.
+App: com.microsoft.edge 150.0.4078.83
+SDK: 2.1.367.0
+OS: windows 10.0.26200.8875
+DeviceType: Desktop
+Manufacturer: Dell Inc.
+Model: Dell Pro 14 PC14250
+Telemetry: yes
+Managed device support: enabled
+[2026-07-24T07:11:38.596Z] [INFO] Telemetry session e856da18-f0f0-4446-88b9-85b613da045a.
+[2026-07-24T07:11:38.609Z] [INFO] Reinitialized cache (v1).
+[2026-07-24T07:19:20.274Z] [INFO] ========================================================================================================================
+[2026-07-24T07:19:20.275Z] [INFO] Initializing MAM Client.
+App: com.microsoft.edge 150.0.4078.83
+SDK: 2.1.367.0
+OS: windows 10.0.26200.8875
+DeviceType: Desktop
+Manufacturer: Dell Inc.
+Model: Dell Pro 14 PC14250
+Telemetry: yes
+Managed device support: enabled
+[2026-07-24T07:19:20.275Z] [INFO] Telemetry session 5a9887ba-877b-4f05-81a5-2aa93c1fc8ff.
+[2026-07-24T07:19:20.292Z] [INFO] Reinitialized cache (v1).
